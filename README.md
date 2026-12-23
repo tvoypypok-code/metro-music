@@ -20,7 +20,7 @@ crawling across it — the way the music app on a Lumia looked and felt, rebuilt
 
 ## Download
 
-**[⬇ Latest APK (Releases)](../../releases/latest)** — requires **Android 13 or newer**, about 0.4 MB.
+**[⬇ Latest APK (Releases)](../../releases/latest)** — requires **Android 13 or newer**, about 0.5 MB.
 
 ### How to install
 1. Open the Releases link above on your phone and download `MetroMusic-x.y.apk`.
@@ -47,7 +47,8 @@ Updates install over the old version; your playlists and settings stay.
   offline listening
 - **Windows Phone volume band** when you press the volume keys in the app
 - Playlists, play queue, search, shuffle/repeat, media notification and lock-screen controls
-- English, Ukrainian and Russian; rename the big "music" title; use your own font (TTF/OTF)
+- English, Ukrainian, Russian, Simplified Chinese (中文) and Japanese (日本語); rename the big "music"
+  title; use your own font (TTF/OTF)
 - Small, plain Java, no ads, no trackers
 
 ## Testing — what to look at
@@ -88,7 +89,7 @@ Known limits:
 живая плитка, свайп обложки вверх/вниз для смены песни, фильтр «показано: вся музыка», режим
 выбора нескольких песен, папка Music из OneDrive (слушать из облака и скачивать), панель громкости
 как на Windows Phone, плей-листы, очередь, поиск, свой заголовок и свой шрифт, языки: русский,
-украинский, английский.
+украинский, английский, китайский (упрощённый), японский.
 
 **Нашли ошибку?** Создайте **[Issue](../../issues)**: модель телефона, версия Android, что делали,
 скриншот. OneDrive работает с личными аккаунтами Microsoft; если вход через браузер не проходит,
